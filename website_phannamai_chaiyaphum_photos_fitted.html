@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คลังพรรณไม้ทั่วประเทศไทย | โรงเรียนชัยภูมิภักดีชุมพล</title>
+<style>
+:root{--green:#245b42;--green2:#3f805c;--mint:#eaf5ed;--cream:#fffaf0;--purple:#6650a4;--ink:#24352b;--muted:#66766b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,"Noto Sans Thai",sans-serif;color:var(--ink);background:#f7fbf7;line-height:1.7}
+header{background:linear-gradient(120deg,#214f3a,#43835b);color:white;padding:18px 6%;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #173b2b33}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.brand{font-weight:700;font-size:1.1rem}.brand small{display:block;font-size:.78rem;font-weight:400;opacity:.85}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.92rem}nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(120deg,#e6f4e8,#f5f0ff);padding:68px 6% 58px}.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;gap:30px;align-items:center}
+.tag{display:inline-block;background:#e2dafa;color:#57418e;border-radius:30px;padding:5px 14px;font-size:.85rem;font-weight:bold}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.25;color:var(--green);margin:15px 0}.hero p{font-size:1.08rem;max-width:650px;color:#4d6253}
+.hero-art{background:white;border:2px solid #d7e9d9;border-radius:28px;padding:30px;text-align:center;box-shadow:0 14px 35px #28543a18}.flower{font-size:6rem;line-height:1.2}.hero-art strong{display:block;color:var(--purple);font-size:1.2rem}
+.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;border:0;border-radius:25px;padding:11px 20px;font:inherit;cursor:pointer;margin-top:10px}.btn:hover{background:#173d2a}
+section{padding:54px 6%}.wrap{max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:28px}.section-head h2{color:var(--green);font-size:1.8rem;margin:0 0 5px}.section-head p{color:var(--muted);margin:0}
+.about{background:white}.about-box{background:var(--mint);border-left:5px solid var(--green2);border-radius:14px;padding:22px 25px}
+.search-row{display:flex;gap:10px;max-width:550px;margin:0 auto 25px}.search-row input{flex:1;min-width:0;border:1px solid #cbdccb;border-radius:25px;padding:12px 16px;font:inherit;background:white}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.plant-card{background:white;border:1px solid #e0eade;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #234b3010}.plant-top{height:190px;min-height:190px;width:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#e4f4e7,#eae4fb);font-size:1rem;overflow:hidden;position:relative;isolation:isolate}.plant-top img{display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain;object-position:center center;padding:6px;box-sizing:border-box;background:transparent}.plant-top .plant-photo-credit{z-index:2}.plant-photo-credit{position:absolute;right:6px;bottom:5px;background:#14251dcc;color:#fff;padding:1px 6px;border-radius:5px;font-size:10px;text-decoration:none;line-height:1.6}.plant-body{padding:18px}.plant-body h3{color:var(--green);margin:0 0 8px}.plant-body p{margin:5px 0;color:#526357}.plant-body details{margin-top:10px;color:#526357}.plant-body summary{color:var(--purple);font-weight:bold;cursor:pointer}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:white;border-radius:16px;padding:18px;text-align:center;border:1px solid #e1ebdf}.step b{display:block;color:var(--green);font-size:1.05rem}.step span{font-size:2rem}
+.notice{background:#f0ecfb;border-radius:18px;padding:22px;text-align:center}.notice h3{color:var(--purple);margin-top:0}
+
+.feedback-panel{max-width:760px;margin:26px auto 0;background:#fff;border:1px solid #dce9dc;border-radius:18px;padding:24px;box-shadow:0 6px 18px #234b3010}
+.feedback-form{display:grid;gap:12px}.feedback-form label{display:grid;gap:5px;font-weight:600;color:#425648}.feedback-form input,.feedback-form textarea{width:100%;border:1px solid #cbdccb;border-radius:10px;padding:11px 13px;font:inherit;background:#fff;color:var(--ink)}.feedback-form textarea{min-height:130px;resize:vertical}.feedback-help{font-size:.9rem;color:var(--muted)}.feedback-form button{justify-self:start}
+@media(max-width:700px){.feedback-panel{padding:18px}.plant-top{height:170px;min-height:170px}}
+footer{background:#214f3a;color:white;text-align:center;padding:25px 6%;font-size:.9rem}footer p{margin:5px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:24px}
+.stats-intro{max-width:760px;margin:0 auto 24px;text-align:center;color:var(--muted)}
+.stat-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+.stat-card{background:white;border:1px solid #e0eade;border-radius:18px;padding:20px;text-align:center;box-shadow:0 6px 18px #234b3010}
+.stat-icon{font-size:2rem}.stat-number{display:block;font-size:2rem;font-weight:800;color:var(--green);line-height:1.35}.stat-label{color:var(--muted);font-size:.92rem}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.stats-panel{background:white;border:1px solid #e0eade;border-radius:18px;padding:22px;min-width:0}
+.stats-panel h3{margin:0 0 14px;color:var(--green)}
+.record-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.record-form label{display:flex;flex-direction:column;gap:5px;font-weight:600;color:#425648;font-size:.92rem}
+.record-form input,.record-form select{width:100%;border:1px solid #cbdccb;border-radius:10px;padding:10px;font:inherit;background:white;color:var(--ink)}
+.record-form .full{grid-column:1/-1}.record-form button{grid-column:1/-1;justify-self:start}
+.bar-list{display:grid;gap:12px}.bar-row{display:grid;grid-template-columns:105px 1fr 42px;align-items:center;gap:9px;font-size:.9rem}.bar-track{height:12px;border-radius:20px;background:#edf3ed;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,#3f805c,#82b98b);border-radius:20px;min-width:0}
+.record-list{display:grid;gap:9px;max-height:260px;overflow:auto}.record-item{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#f5faf5;border-radius:10px;padding:10px 12px;font-size:.9rem}.record-item small{display:block;color:var(--muted)}.delete-record{border:0;background:#fcebea;color:#9b3932;border-radius:8px;padding:6px 9px;cursor:pointer;font:inherit}
+.stats-note{background:#f0ecfb;border-radius:12px;padding:13px 16px;color:#594a80;font-size:.88rem;margin-top:18px}
+@media(max-width:760px){.stats-grid{grid-template-columns:1fr}.stat-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.stat-cards{grid-template-columns:1fr}.record-form{grid-template-columns:1fr}.record-form .full,.record-form button{grid-column:1}.bar-row{grid-template-columns:85px 1fr 34px}}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero-art{max-width:360px;margin:auto}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}header{position:static}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.search-row{flex-direction:column}nav{gap:10px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <div class="brand">🌿 พรรณไม้ในโรงเรียน <small>โรงเรียนชัยภูมิภักดีชุมพล</small></div>
+  <nav aria-label="เมนูหลัก">
+   <a href="#home">หน้าแรก</a><a href="#about">เกี่ยวกับโครงการ</a><a href="#plants">พรรณไม้ทั่วไทย</a><a href="#statistics">สถิติชัยภูมิ</a><a href="#technology">เทคโนโลยี</a><a href="#care">การดูแล</a><a href="#contact">ติดต่อ</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <span class="tag">เรียนรู้ธรรมชาติ • รักษาสิ่งแวดล้อม</span>
+   <h1>สำรวจพรรณไม้<br>ทั่วประเทศไทย</h1>
+   <p>แหล่งเรียนรู้พรรณไม้จาก 6 ภูมิภาคของประเทศไทย ทั้งชื่อวิทยาศาสตร์ ลักษณะเด่น ถิ่นอาศัย และประโยชน์ พร้อมคลังพืชสวนและพืชเกษตรที่พบปลูกทั่วไป</p>
+   <a class="btn" href="#plants">ค้นหาพรรณไม้</a>
+  </div>
+  <div class="hero-art"><div class="flower">🪻🌱</div><strong>รู้จักพืช • เข้าใจธรรมชาติ</strong><p>ร่วมกันดูแลพื้นที่สีเขียวในโรงเรียน</p></div>
+ </div>
+</section>
+<section class="about" id="about">
+ <div class="wrap">
+  <div class="section-head"><h2>เกี่ยวกับเว็บไซต์</h2><p>เรียนรู้และรวบรวมข้อมูลพรรณไม้ในสถานศึกษา</p></div>
+  <div class="about-box">เว็บไซต์นี้เป็นชิ้นงานบูรณาการวิชาเทคโนโลยี จัดทำขึ้นเพื่อแก้ปัญหาการค้นหาข้อมูลพรรณไม้ในโรงเรียนชัยภูมิภักดีชุมพล โดยประยุกต์ใช้การสืบค้นและตรวจสอบข้อมูล การออกแบบเว็บไซต์ และการเขียนโปรแกรมเบื้องต้น เพื่อรวบรวมชื่อพืช ลักษณะเด่น ประโยชน์ และแนวทางการดูแลรักษาให้ค้นหาได้สะดวก</div>
+ </div>
+</section>
+<section id="plants">
+ <div class="wrap">
+  <div class="section-head"><h2>คลังข้อมูลพรรณไม้ทั่วประเทศไทย</h2><p>ตัวอย่างพรรณไม้ 50 ชนิด ครอบคลุมภาคเหนือ ภาคตะวันออกเฉียงเหนือ ภาคกลาง ภาคตะวันออก ภาคตะวันตก และภาคใต้</p></div>
+  <div class="search-row"><input id="search" type="search" placeholder="ค้นหาชื่อไทยหรือชื่อวิทยาศาสตร์..." aria-label="ค้นหาชื่อพรรณไม้"><select id="regionFilter" aria-label="เลือกภูมิภาค" style="border:1px solid #cbdccb;border-radius:25px;padding:12px 14px;font:inherit;background:white"><option value="all">ทุกภูมิภาค</option><option value="ทั่วไป">พืชปลูกทั่วไป</option><option value="ภาคเหนือ">ภาคเหนือ</option><option value="ภาคตะวันออกเฉียงเหนือ">ภาคตะวันออกเฉียงเหนือ</option><option value="ภาคกลาง">ภาคกลาง</option><option value="ภาคตะวันออก">ภาคตะวันออก</option><option value="ภาคตะวันตก">ภาคตะวันตก</option><option value="ภาคใต้">ภาคใต้</option></select></div>
+  <p id="plantCount" style="text-align:center;color:#66766b;margin:-12px 0 22px"></p>
+  <div class="cards" id="plantCards">
+   <article class="plant-card" data-region="ทั่วไป" data-name="อัญชัน clitoria ternatea">
+    <div class="plant-top">🪻</div><div class="plant-body"><h3>อัญชัน</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Clitoria ternatea</i></p>
+    <p><b>ประเภท:</b> ไม้เถาล้มลุก</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบประกอบ ดอกสีน้ำเงินหรือม่วง รูปคล้ายผีเสื้อ</p>
+    <p><b>ประโยชน์:</b> ดอกใช้ให้สีธรรมชาติ และเป็นพืชศึกษาเรื่องสีจากธรรมชาติ</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกบริเวณมีแสงแดด มีค้างให้เลื้อย รดน้ำพอเหมาะ</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="เข็ม ixora coccinea">
+    <div class="plant-top">🌺</div><div class="plant-body"><h3>เข็ม</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Ixora coccinea</i></p>
+    <p><b>ประเภท:</b> ไม้พุ่ม</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเดี่ยวสีเขียว ดอกออกเป็นช่อ มีหลายสี เช่น แดง ส้ม ชมพู</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกประดับสวนและจัดภูมิทัศน์</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่มีแดด ดินระบายน้ำดี ตัดแต่งกิ่งตามเหมาะสม</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="เฟื่องฟ้า bougainvillea spectabilis">
+    <div class="plant-top">🌸</div><div class="plant-body"><h3>เฟื่องฟ้า</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Bougainvillea spectabilis</i></p>
+    <p><b>ประเภท:</b> ไม้พุ่มหรือไม้เลื้อย</p>
+    <p><b>ลักษณะทั่วไป:</b> มีหนาม ใบเดี่ยว ส่วนที่มีสีสดเป็นใบประดับรอบดอกเล็ก</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกประดับอาคารและสวน</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ต้องการแสงแดดมาก รดน้ำเมื่อดินเริ่มแห้ง และตัดแต่งกิ่ง</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ชบา hibiscus rosa-sinensis">
+    <div class="plant-top">🌺</div><div class="plant-body"><h3>ชบา</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Hibiscus rosa-sinensis</i></p>
+    <p><b>ประเภท:</b> ไม้พุ่ม</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเดี่ยว ขอบใบหยัก ดอกขนาดใหญ่ มีหลายสี</p>
+    <p><b>ประโยชน์:</b> ปลูกประดับและใช้ศึกษาส่วนประกอบของดอก</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แดดจัดถึงแดดครึ่งวัน รดน้ำสม่ำเสมอ</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ลีลาวดี plumeria rubra">
+    <div class="plant-top">🌼</div><div class="plant-body"><h3>ลีลาวดี</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Plumeria rubra</i></p>
+    <p><b>ประเภท:</b> ไม้ยืนต้นขนาดเล็ก</p>
+    <p><b>ลักษณะทั่วไป:</b> ลำต้นมียาง ใบรวมกันบริเวณปลายกิ่ง ดอกมีกลิ่นหอม</p>
+    <p><b>ประโยชน์:</b> ให้ร่มเงาและนิยมปลูกประดับ</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แดดจัด ดินระบายน้ำดี ไม่ควรให้น้ำขัง</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="มะม่วง mangifera indica">
+    <div class="plant-top">🥭</div><div class="plant-body"><h3>มะม่วง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Mangifera indica</i></p>
+    <p><b>ประเภท:</b> ไม้ยืนต้น</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเดี่ยวเรียวยาว ดอกออกเป็นช่อ ผลมีเนื้อและเมล็ดแข็ง</p>
+    <p><b>ประโยชน์:</b> ผลใช้รับประทานและแปรรูป</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่มีแสงแดดเพียงพอ รดน้ำช่วงต้นยังเล็กและดูแลดิน</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="มะขาม tamarindus indica">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>มะขาม</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Tamarindus indica</i></p>
+    <p><b>ประเภท:</b> ไม้ยืนต้น</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบประกอบแบบขนนก ดอกเล็ก ผลเป็นฝัก</p>
+    <p><b>ประโยชน์:</b> ผลใช้ประกอบอาหารและแปรรูป ใบให้ร่มเงา</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในพื้นที่กว้าง มีแดด และระบายน้ำได้ดี</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="กล้วย musa × paradisiaca">
+    <div class="plant-top">🍌</div><div class="plant-body"><h3>กล้วย</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Musa × paradisiaca</i></p>
+    <p><b>ประเภท:</b> ไม้ล้มลุกขนาดใหญ่</p>
+    <p><b>ลักษณะทั่วไป:</b> ลำต้นเทียม ใบใหญ่ยาว ดอกเป็นปลี ผลรวมเป็นเครือ</p>
+    <p><b>ประโยชน์:</b> ผลรับประทานได้ ใบใช้ห่ออาหาร</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ต้องการน้ำสม่ำเสมอ ดินชุ่มชื้นแต่ไม่แฉะ และมีแสงแดด</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="มะละกอ carica papaya">
+    <div class="plant-top">🍈</div><div class="plant-body"><h3>มะละกอ</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Carica papaya</i></p>
+    <p><b>ประเภท:</b> ไม้ล้มลุกอายุหลายปี</p>
+    <p><b>ลักษณะทั่วไป:</b> ลำต้นตั้งตรง ใบใหญ่เว้าเป็นแฉก ผลมีเมล็ดจำนวนมาก</p>
+    <p><b>ประโยชน์:</b> ผลใช้รับประทานทั้งดิบและสุก</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แดดจัด ดินระบายน้ำดี และหลีกเลี่ยงน้ำขัง</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="มะนาว citrus aurantiifolia">
+    <div class="plant-top">🍋</div><div class="plant-body"><h3>มะนาว</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Citrus aurantiifolia</i></p>
+    <p><b>ประเภท:</b> ไม้พุ่มหรือไม้ต้นขนาดเล็ก</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบมีกลิ่นหอม ดอกสีขาว ผลกลมมีรสเปรี้ยว</p>
+    <p><b>ประโยชน์:</b> ใช้ปรุงอาหารและเครื่องดื่ม</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ให้แดดเพียงพอ รดน้ำสม่ำเสมอ และบำรุงดิน</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ตะไคร้ cymbopogon citratus">
+    <div class="plant-top">🌱</div><div class="plant-body"><h3>ตะไคร้</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Cymbopogon citratus</i></p>
+    <p><b>ประเภท:</b> พืชล้มลุกแตกกอ</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเรียวยาว ขอบใบคม โคนกาบใบซ้อนกัน</p>
+    <p><b>ประโยชน์:</b> ใช้เป็นเครื่องเทศและส่วนประกอบอาหาร</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แดดจัด ดินระบายน้ำดี รดน้ำตามความเหมาะสม</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="เตยหอม pandanus amaryllifolius">
+    <div class="plant-top">🌿</div><div class="plant-body"><h3>เตยหอม</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Pandanus amaryllifolius</i></p>
+    <p><b>ประเภท:</b> ไม้พุ่มขนาดเล็ก</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเรียวยาวสีเขียว มีกลิ่นหอม ใบเรียงเวียน</p>
+    <p><b>ประโยชน์:</b> ใช้แต่งกลิ่นและสีอาหาร</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ชอบดินชื้นและแสงแดดรำไรถึงแดดครึ่งวัน</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ว่านหางจระเข้ aloe vera">
+    <div class="plant-top">🪴</div><div class="plant-body"><h3>ว่านหางจระเข้</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Aloe vera</i></p>
+    <p><b>ประเภท:</b> พืชอวบน้ำ</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบหนาอวบน้ำเรียงเป็นกอ ขอบใบมีหนามเล็ก</p>
+    <p><b>ประโยชน์:</b> ปลูกเป็นไม้ประดับและศึกษาโครงสร้างพืชอวบน้ำ</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ใช้ดินระบายน้ำดี รดน้ำเมื่อดินแห้ง ไม่ให้น้ำขัง</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="พลูด่าง epipremnum aureum">
+    <div class="plant-top">🍃</div><div class="plant-body"><h3>พลูด่าง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Epipremnum aureum</i></p>
+    <p><b>ประเภท:</b> ไม้เลื้อย</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบรูปหัวใจ มีลวดลายสีเขียวสลับเหลืองหรือขาว</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกประดับและศึกษาเรื่องการขยายพันธุ์</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แสงรำไร รดน้ำเมื่อหน้าดินเริ่มแห้ง</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="สาวน้อยประแป้ง dieffenbachia seguine">
+    <div class="plant-top">🌱</div><div class="plant-body"><h3>สาวน้อยประแป้ง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Dieffenbachia seguine</i></p>
+    <p><b>ประเภท:</b> ไม้ประดับล้มลุก</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบใหญ่ มีลายด่างสีเขียวและครีม</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกประดับเพื่อความสวยงาม</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>วางในที่แสงรำไร รดน้ำพอเหมาะ; ยางอาจระคายเคืองและเป็นพิษหากกิน</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ไทรเกาหลี ficus microcarpa">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ไทรเกาหลี</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Ficus microcarpa</i></p>
+    <p><b>ประเภท:</b> ไม้ยืนต้นหรือไม้พุ่ม</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเล็กสีเขียว แตกกิ่งหนาแน่น</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกเป็นแนวรั้วและตัดแต่งเป็นรูปทรง</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่มีแสงแดด รดน้ำสม่ำเสมอช่วงตั้งตัว</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ประดู่ pterocarpus indicus">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ประดู่</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Pterocarpus indicus</i></p>
+    <p><b>ประเภท:</b> ไม้ยืนต้น</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบประกอบ ดอกสีเหลืองออกเป็นช่อ ผลมีปีก</p>
+    <p><b>ประโยชน์:</b> ให้ร่มเงาและเป็นไม้เนื้อแข็ง</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>เหมาะกับพื้นที่กว้าง มีแสงแดดและดินระบายน้ำดี</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="ราชพฤกษ์ cassia fistula">
+    <div class="plant-top">🌼</div><div class="plant-body"><h3>ราชพฤกษ์</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Cassia fistula</i></p>
+    <p><b>ประเภท:</b> ไม้ยืนต้น</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบประกอบ ดอกสีเหลืองห้อยเป็นช่อ ฝักยาวทรงกระบอก</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกเป็นไม้ประดับและไม้ให้ร่มเงา</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แดดจัด รดน้ำช่วงต้นยังเล็ก</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="พุด gardenia jasminoides">
+    <div class="plant-top">🤍</div><div class="plant-body"><h3>พุด</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Gardenia jasminoides</i></p>
+    <p><b>ประเภท:</b> ไม้พุ่ม</p>
+    <p><b>ลักษณะทั่วไป:</b> ใบเดี่ยวสีเขียวเข้ม ดอกสีขาวมีกลิ่นหอม</p>
+    <p><b>ประโยชน์:</b> นิยมปลูกประดับและใช้จัดสวน</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ชอบดินชุ่มชื้นระบายน้ำดี และแสงแดดรำไรถึงครึ่งวัน</details></div>
+   </article>
+   <article class="plant-card" data-region="ทั่วไป" data-name="มะเขือเทศ solanum lycopersicum">
+    <div class="plant-top">🍅</div><div class="plant-body"><h3>มะเขือเทศ</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Solanum lycopersicum</i></p>
+    <p><b>ประเภท:</b> พืชล้มลุก</p>
+    <p><b>ลักษณะทั่วไป:</b> ลำต้นมีขนอ่อน ดอกสีเหลือง ผลมีหลายขนาดและสี</p>
+    <p><b>ประโยชน์:</b> ผลใช้ประกอบอาหารและศึกษาเรื่องการเจริญเติบโตของพืช</p>
+    <details><summary>วิธีปลูกและดูแลรักษา</summary>ปลูกในที่แดดเพียงพอ ทำค้างเมื่อจำเป็น และรดน้ำสม่ำเสมอ</details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคเหนือ" data-name="สัก tectona grandis ภาคเหนือ ป่าเบญจพรรณและป่าผสมผลัดใบในพื้นที่ภาคเหนือและภูมิภาคอื่น">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>สัก</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Tectona grandis</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบในป่าเบญจพรรณ ใบใหญ่สากมือ ดอกออกเป็นช่อสีขาว</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ไม้มีค่า ใช้ในงานก่อสร้างและงานไม้</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าผสมผลัดใบในพื้นที่ภาคเหนือและภูมิภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคเหนือ" data-name="สนสามใบ pinus kesiya ภาคเหนือ ป่าสนเขาในพื้นที่สูงทางภาคเหนือ">
+    <div class="plant-top">🌲</div><div class="plant-body"><h3>สนสามใบ</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Pinus kesiya</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้针ใบเขียวเป็นกระจุก กระจุกละ 3 ใบ มีโคนแข็ง</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้เด่นของป่าสนและช่วยสร้างถิ่นอาศัยให้สิ่งมีชีวิต</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าสนเขาในพื้นที่สูงทางภาคเหนือ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคเหนือ" data-name="สนสองใบ pinus merkusii ภาคเหนือ ป่าสนเขาในภาคเหนือและบางพื้นที่ของไทย">
+    <div class="plant-top">🌲</div><div class="plant-body"><h3>สนสองใบ</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Pinus merkusii</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นเปลือกแตกเป็นสะเก็ด ใบเข็มออกเป็นคู่</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ใช้ศึกษาเรื่องป่าสนและระบบนิเวศพื้นที่สูง</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าสนเขาในภาคเหนือและบางพื้นที่ของไทย <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคเหนือ" data-name="นางพญาเสือโคร่ง prunus cerasoides ภาคเหนือ ป่าดิบเขาและพื้นที่สูงทางภาคเหนือ">
+    <div class="plant-top">🌸</div><div class="plant-body"><h3>นางพญาเสือโคร่ง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Prunus cerasoides</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ ดอกสีชมพูอ่อนถึงชมพู ออกดอกเด่นในฤดูหนาว</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้ดอกที่มีคุณค่าต่อการเรียนรู้และการท่องเที่ยวเชิงธรรมชาติ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าดิบเขาและพื้นที่สูงทางภาคเหนือ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคเหนือ" data-name="กาสะลองคำ mayodendron igneum ภาคเหนือ ป่าเบญจพรรณและป่าดิบแล้งบางพื้นที่ทางภาคเหนือ">
+    <div class="plant-top">🌼</div><div class="plant-body"><h3>กาสะลองคำ</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Mayodendron igneum</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นขนาดเล็กถึงกลาง ดอกสีส้มอมแดงออกเป็นช่อ</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ปลูกประดับและเป็นแหล่งอาหารของแมลงผสมเกสร</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าดิบแล้งบางพื้นที่ทางภาคเหนือ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออกเฉียงเหนือ" data-name="เต็ง shorea obtusa ภาคตะวันออกเฉียงเหนือ ป่าเต็งรังในภาคตะวันออกเฉียงเหนือและภาคอื่น">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>เต็ง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Shorea obtusa</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออกเฉียงเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ ใบเดี่ยว ดอกเล็ก ผลมีปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้เด่นของป่าเต็งรังและมีบทบาทต่อระบบนิเวศป่าแห้ง</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเต็งรังในภาคตะวันออกเฉียงเหนือและภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออกเฉียงเหนือ" data-name="รัง shorea siamensis ภาคตะวันออกเฉียงเหนือ ป่าเต็งรังในภาคตะวันออกเฉียงเหนือและภาคเหนือ">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>รัง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Shorea siamensis</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออกเฉียงเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ เปลือกหนา ใบค่อนข้างหนา ผลมีปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นองค์ประกอบสำคัญของป่าเต็งรัง</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเต็งรังในภาคตะวันออกเฉียงเหนือและภาคเหนือ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออกเฉียงเหนือ" data-name="พลวง dipterocarpus tuberculatus ภาคตะวันออกเฉียงเหนือ ป่าเต็งรังและป่าเบญจพรรณในภาคอีสานและภาคเหนือ">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>พลวง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Dipterocarpus tuberculatus</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออกเฉียงเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ ใบใหญ่ ผลมีปีกยาวสองปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ช่วยคงความหลากหลายของป่าเต็งรังและป่าเบญจพรรณ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเต็งรังและป่าเบญจพรรณในภาคอีสานและภาคเหนือ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออกเฉียงเหนือ" data-name="มะค่าโมง afzelia xylocarpa ภาคตะวันออกเฉียงเหนือ ป่าเบญจพรรณและป่าดิบแล้งในหลายภูมิภาค รวมถึงภาคอีสาน">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>มะค่าโมง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Afzelia xylocarpa</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออกเฉียงเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นขนาดใหญ่ ใบประกอบแบบขนนก ฝักแข็ง</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้เนื้อแข็งมีค่าและเป็นพืชอาหารของสัตว์ป่าบางชนิด</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าดิบแล้งในหลายภูมิภาค รวมถึงภาคอีสาน <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออกเฉียงเหนือ" data-name="มะขามป้อม phyllanthus emblica ภาคตะวันออกเฉียงเหนือ ป่าเบญจพรรณและป่าโปร่งในภาคอีสานและภูมิภาคอื่น">
+    <div class="plant-top">🍈</div><div class="plant-body"><h3>มะขามป้อม</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Phyllanthus emblica</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออกเฉียงเหนือ</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ต้นขนาดเล็กถึงกลาง ใบเล็กเรียงสองข้างกิ่ง ผลกลมสีเขียวอมเหลือง</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ผลรับประทานได้และใช้เป็นพืชสมุนไพรพื้นบ้าน</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าโปร่งในภาคอีสานและภูมิภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคกลาง" data-name="ยางนา dipterocarpus alatus ภาคกลาง ป่าดิบแล้งและป่าดิบชื้น รวมถึงที่ราบลุ่มภาคกลาง">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ยางนา</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Dipterocarpus alatus</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคกลาง</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นขนาดใหญ่ ลำต้นตรง มีพูพอน ใบเดี่ยว ผลมีปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ให้ร่มเงา เป็นไม้เศรษฐกิจและช่วยฟื้นฟูป่าชื้น</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าดิบแล้งและป่าดิบชื้น รวมถึงที่ราบลุ่มภาคกลาง <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคกลาง" data-name="ตะเคียนทอง hopea odorata ภาคกลาง ป่าดิบชื้นและพื้นที่ชุ่มชื้นในภาคกลาง ภาคตะวันออก และภาคใต้">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ตะเคียนทอง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Hopea odorata</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคกลาง</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นขนาดใหญ่ ใบเดี่ยว ดอกเล็กสีเหลืองอ่อน ผลมีปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้เนื้อแข็งและเป็นส่วนหนึ่งของป่าดิบชื้น</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าดิบชื้นและพื้นที่ชุ่มชื้นในภาคกลาง ภาคตะวันออก และภาคใต้ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคกลาง" data-name="ตะแบกนา lagerstroemia floribunda ภาคกลาง ป่าเบญจพรรณและป่าดิบแล้ง พบได้หลายภาค">
+    <div class="plant-top">🌸</div><div class="plant-body"><h3>ตะแบกนา</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Lagerstroemia floribunda</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคกลาง</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้น เปลือกลำต้นล่อนเป็นแผ่น ดอกสีม่วงอมชมพูเป็นช่อ</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ปลูกให้ร่มเงาและเป็นไม้ประดับริมทาง</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าดิบแล้ง พบได้หลายภาค <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคกลาง" data-name="จิกนา barringtonia acutangula ภาคกลาง ริมแม่น้ำ หนอง บึง และพื้นที่น้ำท่วมถึง">
+    <div class="plant-top">🌿</div><div class="plant-body"><h3>จิกนา</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Barringtonia acutangula</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคกลาง</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ต้นริมน้ำ ใบเดี่ยว ดอกเป็นช่อยาวห้อยลง ผลมีเหลี่ยม</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เหมาะเป็นไม้ริมน้ำและช่วยเพิ่มความหลากหลายของพื้นที่ชุ่มน้ำ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ริมแม่น้ำ หนอง บึง และพื้นที่น้ำท่วมถึง <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคกลาง" data-name="กุ่มน้ำ crateva magna ภาคกลาง ป่าริมน้ำและพื้นที่ชุ่มน้ำในหลายภูมิภาค">
+    <div class="plant-top">🌼</div><div class="plant-body"><h3>กุ่มน้ำ</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Crateva magna</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคกลาง</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ต้นขนาดเล็ก ใบประกอบสามใบ ดอกมีเกสรยาวเด่น</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ปลูกประดับและเป็นพืชที่พบในระบบนิเวศริมน้ำ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าริมน้ำและพื้นที่ชุ่มน้ำในหลายภูมิภาค <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออก" data-name="กฤษณา aquilaria crassna ภาคตะวันออก ป่าดิบชื้นทางภาคตะวันออกและภาคใต้บางพื้นที่">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>กฤษณา</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Aquilaria crassna</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นไม่ผลัดใบ ใบเดี่ยว ดอกขนาดเล็ก ผลเป็นแคปซูล</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เนื้อไม้บางส่วนอาจสร้างสารหอมเมื่อเกิดบาดแผลหรือการติดเชื้อ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าดิบชื้นทางภาคตะวันออกและภาคใต้บางพื้นที่ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออก" data-name="โกงกางใบเล็ก rhizophora apiculata ภาคตะวันออก ป่าชายเลนชายฝั่งภาคตะวันออกและภาคใต้">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>โกงกางใบเล็ก</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Rhizophora apiculata</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ป่าชายเลน มีรากค้ำจุน เมล็ดงอกคาต้นเป็นแท่งยาว</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ช่วยลดแรงคลื่น ดักตะกอน และเป็นแหล่งอนุบาลสัตว์น้ำ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าชายเลนชายฝั่งภาคตะวันออกและภาคใต้ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออก" data-name="ลำพู sonneratia caseolaris ภาคตะวันออก ริมคลองและพื้นที่น้ำกร่อยในป่าชายเลน">
+    <div class="plant-top">🌺</div><div class="plant-body"><h3>ลำพู</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Sonneratia caseolaris</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ป่าชายเลน มีรากหายใจรูปกรวย ดอกสีแดง ผลกลม</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ดอกเป็นแหล่งอาหารของค้างคาวและแมลงบางชนิด</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ริมคลองและพื้นที่น้ำกร่อยในป่าชายเลน <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออก" data-name="มังคุด garcinia mangostana ภาคตะวันออก สวนผลไม้ในภาคตะวันออกและภาคใต้">
+    <div class="plant-top">🥭</div><div class="plant-body"><h3>มังคุด</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Garcinia mangostana</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ผลเขตร้อน ใบหนาเป็นมัน ผลกลม เปลือกสีม่วงเข้ม</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ผลรับประทานได้ เป็นพืชเศรษฐกิจสำคัญของภาคตะวันออก</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>สวนผลไม้ในภาคตะวันออกและภาคใต้ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันออก" data-name="ทุเรียน durio zibethinus ภาคตะวันออก สวนผลไม้ภาคตะวันออกและภาคใต้">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ทุเรียน</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Durio zibethinus</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันออก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ผลขนาดใหญ่ ใบเรียวยาว ผลมีหนาม เปลือกหนา</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ผลรับประทานได้และเป็นพืชเศรษฐกิจสำคัญ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>สวนผลไม้ภาคตะวันออกและภาคใต้ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันตก" data-name="แดง xylia xylocarpa ภาคตะวันตก ป่าเบญจพรรณและป่าเต็งรังทางภาคตะวันตกและภาคอื่น">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>แดง</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Xylia xylocarpa</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันตก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ ใบประกอบ ดอกเล็กเป็นช่อ ผลเป็นฝักแบน</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้เนื้อแข็งและเป็นองค์ประกอบของป่าเบญจพรรณ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าเต็งรังทางภาคตะวันตกและภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันตก" data-name="ชิงชัน dalbergia oliveri ภาคตะวันตก ป่าเบญจพรรณและป่าดิบแล้งบางพื้นที่ทางภาคตะวันตก">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ชิงชัน</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Dalbergia oliveri</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันตก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ ใบประกอบแบบขนนก ดอกเล็กสีขาว</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นไม้เนื้อแข็งมีค่า ควรใช้จากแหล่งที่ถูกกฎหมายและส่งเสริมการอนุรักษ์</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าดิบแล้งบางพื้นที่ทางภาคตะวันตก <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันตก" data-name="ประดู่ป่า pterocarpus macrocarpus ภาคตะวันตก ป่าเบญจพรรณและป่าเต็งรังในภาคตะวันตกและหลายภูมิภาค">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>ประดู่ป่า</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Pterocarpus macrocarpus</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันตก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้นผลัดใบ ดอกสีเหลือง ฝักกลมแบนมีปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ให้ร่มเงาและเป็นไม้เนื้อแข็งที่มีความสำคัญทางเศรษฐกิจ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเบญจพรรณและป่าเต็งรังในภาคตะวันตกและหลายภูมิภาค <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันตก" data-name="พะยอม shorea roxburghii ภาคตะวันตก ป่าเต็งรังและป่าเบญจพรรณในภาคตะวันตกและภาคอื่น">
+    <div class="plant-top">🌼</div><div class="plant-body"><h3>พะยอม</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Shorea roxburghii</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันตก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ยืนต้น ใบเดี่ยว ดอกสีขาวนวลมีกลิ่นหอม ผลมีปีก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ปลูกเป็นไม้ประดับและเป็นไม้ป่าที่มีคุณค่าต่อระบบนิเวศ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าเต็งรังและป่าเบญจพรรณในภาคตะวันตกและภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคตะวันตก" data-name="ไผ่รวก thyrsostachys siamensis ภาคตะวันตก ป่าโปร่งและพื้นที่ปลูกในภาคตะวันตกและภาคเหนือ">
+    <div class="plant-top">🎋</div><div class="plant-body"><h3>ไผ่รวก</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Thyrsostachys siamensis</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคตะวันตก</p>
+    <p><b>ลักษณะทั่วไป:</b> ไผ่ขึ้นเป็นกอ ลำตรงขนาดไม่ใหญ่มาก ปล้องชัด</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ใช้ทำเครื่องจักสานและงานหัตถกรรมพื้นบ้าน</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าโปร่งและพื้นที่ปลูกในภาคตะวันตกและภาคเหนือ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคใต้" data-name="จาก nypa fruticans ภาคใต้ ป่าชายเลนและปากแม่น้ำภาคใต้">
+    <div class="plant-top">🌴</div><div class="plant-body"><h3>จาก</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Nypa fruticans</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคใต้</p>
+    <p><b>ลักษณะทั่วไป:</b> ปาล์มลำต้นอยู่ใต้ดิน ใบยาวใหญ่ ช่อผลรวมเป็นกระจุกกลม</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ใบใช้มุงหลังคาและห่ออาหาร น้ำหวานจากช่อดอกใช้ทำผลิตภัณฑ์พื้นบ้าน</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าชายเลนและปากแม่น้ำภาคใต้ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคใต้" data-name="มะพร้าว cocos nucifera ภาคใต้ พื้นที่ชายฝั่งและสวนเกษตรภาคใต้ รวมถึงภาคอื่น">
+    <div class="plant-top">🥥</div><div class="plant-body"><h3>มะพร้าว</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Cocos nucifera</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคใต้</p>
+    <p><b>ลักษณะทั่วไป:</b> ปาล์มลำต้นเดี่ยว ใบประกอบแบบขนนก ผลมีเปลือกเส้นใย</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ใช้ประโยชน์ได้ทั้งน้ำและเนื้อมะพร้าว รวมถึงเส้นใยและกะลา</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>พื้นที่ชายฝั่งและสวนเกษตรภาคใต้ รวมถึงภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคใต้" data-name="หมาก areca catechu ภาคใต้ สวนผสมและชุมชนเกษตรในภาคใต้และภาคอื่น">
+    <div class="plant-top">🌴</div><div class="plant-body"><h3>หมาก</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Areca catechu</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคใต้</p>
+    <p><b>ลักษณะทั่วไป:</b> ปาล์มลำต้นเรียว ใบประกอบแบบขนนก ผลรูปไข่สีส้มเมื่อสุก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> เป็นพืชเศรษฐกิจและพืชวัฒนธรรมในบางชุมชน; การบริโภคมีความเสี่ยงต่อสุขภาพ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>สวนผสมและชุมชนเกษตรในภาคใต้และภาคอื่น <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคใต้" data-name="โกงกางใบใหญ่ rhizophora mucronata ภาคใต้ ป่าชายเลนชายฝั่งภาคใต้และภาคตะวันออก">
+    <div class="plant-top">🌳</div><div class="plant-body"><h3>โกงกางใบใหญ่</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Rhizophora mucronata</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคใต้</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ป่าชายเลน มีรากค้ำจุนเด่น ใบใหญ่กว่าชนิดโกงกางใบเล็ก</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ช่วยยึดตะกอนชายฝั่งและเป็นแหล่งอาศัยของสัตว์น้ำ</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าชายเลนชายฝั่งภาคใต้และภาคตะวันออก <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+   <article class="plant-card" data-region="ภาคใต้" data-name="แสมขาว avicennia alba ภาคใต้ ป่าชายเลนบริเวณชายฝั่งและปากแม่น้ำภาคใต้">
+    <div class="plant-top">🌿</div><div class="plant-body"><h3>แสมขาว</h3>
+    <p><b>ชื่อวิทยาศาสตร์:</b> <i>Avicennia alba</i></p>
+    <p><b>ภูมิภาคตัวอย่าง:</b> ภาคใต้</p>
+    <p><b>ลักษณะทั่วไป:</b> ไม้ป่าชายเลน มีรากหายใจเรียวยื่นขึ้นจากดิน ใบด้านล่างสีอ่อน</p>
+    <p><b>ประโยชน์/ความสำคัญ:</b> ช่วยดักตะกอนและเป็นส่วนหนึ่งของแนวป่าชายเลน</p>
+    <details><summary>ถิ่นอาศัยและการกระจายพันธุ์</summary>ป่าชายเลนบริเวณชายฝั่งและปากแม่น้ำภาคใต้ <br><small>ภูมิภาคที่ระบุเป็นตัวอย่างพื้นที่เด่น ไม่ได้หมายความว่าพบเฉพาะภูมิภาคนี้</small></details></div>
+   </article>
+  </div>
+  <p style="text-align:center;color:#748276;font-size:.85rem;margin-top:18px">หมายเหตุ: คลังนี้เป็นตัวอย่างพรรณไม้ 50 ชนิด (พืชปลูกทั่วไป 20 ชนิด และพรรณไม้แบ่งตามภูมิภาคตัวอย่างอีก 30 ชนิด) ไม่ใช่บัญชีรายชื่อพืชทั้งหมดของประเทศไทย และไม่ได้ยืนยันว่าพบทุกชนิดในโรงเรียน พืชหลายชนิดกระจายพันธุ์ข้ามภูมิภาค การระบุภูมิภาคจึงใช้เพื่อช่วยเรียนรู้ ไม่ใช่ขอบเขตการพบแบบจำกัด</p>
+ </div>
+</section>
+
+
+<section id="national-sources" style="background:#fff">
+ <div class="wrap">
+  <div class="section-head"><h2>แหล่งค้นคว้าพรรณไม้ทั่วประเทศไทย</h2><p>ใช้ตรวจสอบชื่อพฤกษศาสตร์ ชื่อท้องถิ่น ลักษณะ และตัวอย่างพรรณไม้เพิ่มเติม</p></div>
+  <div class="about-box">
+   <ul>
+    <li><a href="https://botany.dnp.go.th/" target="_blank" rel="noopener">ส่วนพฤกษศาสตร์ป่าไม้ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช</a> — ฐานข้อมูลชื่อพรรณไม้ รายละเอียดทางพฤกษศาสตร์ และการกระจายพันธุ์</li>
+    <li><a href="https://gdcatalog.go.th/dataset/gdpublish-plant-species" target="_blank" rel="noopener">ชุดข้อมูลชนิดพันธุ์พืชที่พบในประเทศไทย (Government Data Catalog)</a> — รายชื่อชนิดพืชและชื่อพฤกษศาสตร์จากกรมอุทยานแห่งชาติฯ</li>
+    <li><a href="https://thbif.onep.go.th/" target="_blank" rel="noopener">ระบบฐานข้อมูลความหลากหลายทางชีวภาพประเทศไทย (TH-BIF)</a> — ข้อมูลความหลากหลายทางชีวภาพและชนิดพันธุ์</li>
+   </ul>
+   <p style="margin-bottom:0;font-size:.9rem">ข้อมูลในเว็บไซต์นี้เป็นเนื้อหาสรุปเพื่อการศึกษา ควรตรวจสอบชื่อวิทยาศาสตร์และการกระจายพันธุ์กับฐานข้อมูลทางการก่อนนำไปใช้อ้างอิงทางวิชาการ</p>
+  </div>
+ </div>
+</section>
+
+<section id="statistics" style="background:#f1f7f1">
+ <div class="wrap">
+  <div class="section-head"><h2>📊 สถิติการปลูกต้นไม้ในจังหวัดชัยภูมิ</h2><p>ข้อมูลจากโครงการปลูกต้นไม้และรายงานผลการดำเนินงานของกรมป่าไม้</p></div>
+  <div class="stat-cards">
+   <div class="stat-card"><div class="stat-icon">🌳</div><span class="stat-number">47,512</span><span class="stat-label">ต้นไม้ในโครงการ “รวมใจไทย ปลูกต้นไม้ เพื่อแผ่นดิน”</span></div>
+   <div class="stat-card"><div class="stat-icon">🙋</div><span class="stat-number">1,847</span><span class="stat-label">ผู้ปลูกที่ลงทะเบียนในจังหวัดชัยภูมิ</span></div>
+   <div class="stat-card"><div class="stat-icon">🌱</div><span class="stat-number">1,737</span><span class="stat-label">ต้นไม้ในรายการสวนป่าไม้เศรษฐกิจที่รายงานปีงบประมาณ 2566</span></div>
+  </div>
+  <div class="stats-grid">
+   <div class="stats-panel" style="grid-column:1/-1">
+    <h3>🌿 จำนวนต้นไม้แยกตามชนิด — รายงานกรมป่าไม้ ปีงบประมาณ 2566</h3>
+    <p style="color:#657568;font-size:.92rem">สรุปจากรายการชนิดไม้ของจังหวัดชัยภูมิในตารางผลการดำเนินงานพื้นที่สวนป่าที่ขึ้นทะเบียน (รวม 1,737 ต้น จาก 14 รายการข้อมูล)</p>
+    <div class="bar-list">
+     <div class="bar-row"><span>สัก</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><b>942</b></div>
+     <div class="bar-row"><span>สะเดา</span><div class="bar-track"><div class="bar-fill" style="width:36.5%"></div></div><b>344</b></div>
+     <div class="bar-row"><span>พะยูง</span><div class="bar-track"><div class="bar-fill" style="width:30%"></div></div><b>283</b></div>
+     <div class="bar-row"><span>ประดู่ป่า</span><div class="bar-track"><div class="bar-fill" style="width:11.6%"></div></div><b>109</b></div>
+     <div class="bar-row"><span>ยางนา</span><div class="bar-track"><div class="bar-fill" style="width:3.2%"></div></div><b>30</b></div>
+     <div class="bar-row"><span>มะค่าโมง</span><div class="bar-track"><div class="bar-fill" style="width:1.3%"></div></div><b>12</b></div>
+     <div class="bar-row"><span>แดง</span><div class="bar-track"><div class="bar-fill" style="width:.85%"></div></div><b>8</b></div>
+     <div class="bar-row"><span>ตะเคียนทอง</span><div class="bar-track"><div class="bar-fill" style="width:.55%"></div></div><b>5</b></div>
+     <div class="bar-row"><span>พะยอม</span><div class="bar-track"><div class="bar-fill" style="width:.32%"></div></div><b>3</b></div>
+     <div class="bar-row"><span>แคนา</span><div class="bar-track"><div class="bar-fill" style="width:.11%"></div></div><b>1</b></div>
+    </div>
+   </div>
+   <div class="stats-panel" style="grid-column:1/-1">
+    <h3>📅 ข้อมูลโครงการปลูกต้นไม้ ปี พ.ศ. 2562</h3>
+    <p>โครงการ “รวมใจไทย ปลูกต้นไม้ เพื่อแผ่นดิน” มีข้อมูลจังหวัดชัยภูมิ ณ วันที่ 18 มิถุนายน 2562 จำนวน <b>47,512 ต้น</b> และผู้ปลูก <b>1,847 คน</b></p>
+    <p style="color:#657568;font-size:.9rem">ตัวเลขนี้เป็นสถิติสะสมของโครงการ ณ วันที่ระบุ ไม่ใช่ยอดปลูกเฉพาะปี 2562 และไม่ควรนำไปรวมกับข้อมูลสวนป่าในรายงานปี 2566 เพราะเป็นคนละชุดข้อมูลและวิธีนับ</p>
+   </div>
+   <div class="stats-panel" style="grid-column:1/-1">
+    <h3>📚 แหล่งข้อมูลอ้างอิง</h3>
+    <ul>
+     <li><a href="https://www.chiangmai.go.th/managing/public/M1/D25Jun2019141317.pdf" target="_blank" rel="noopener">เอกสารประชาสัมพันธ์โครงการ “รวมใจไทย ปลูกต้นไม้ เพื่อแผ่นดิน” หน้า 107</a> — ข้อมูลสถิติโครงการ ณ 18/6/2562</li>
+     <li><a href="https://www.forest.go.th/cert/wp-content/uploads/sites/98/2025/06/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%B5-2566-1.pdf" target="_blank" rel="noopener">รายงานผลการดำเนินงานส่วนส่งเสริมการปลูกไม้เศรษฐกิจ กรมป่าไม้ ปีงบประมาณ 2566</a> — ตารางผลการดำเนินงานสวนป่าที่ขึ้นทะเบียน</li>
+    </ul>
+   </div>
+  </div>
+  <p style="font-size:.88rem;color:#68796b;margin-top:16px">หมายเหตุ: ตัวเลข 1,737 ต้นเป็นผลรวมที่คำนวณจากจำนวนต้นไม้แยกชนิดในตารางรายงานปีงบประมาณ 2566 ไม่ได้หมายความว่าเป็นจำนวนต้นที่ปลูกใหม่ทั้งหมดในปีนั้น ส่วนข้อมูลโครงการปี 2562 เป็นสถิติสะสม ณ วันที่รายงาน</p>
+ </div>
+</section>
+
+<section id="technology" class="about">
+ <div class="wrap">
+  <div class="section-head"><h2>การบูรณาการความรู้วิชาเทคโนโลยี</h2><p>ใช้กระบวนการออกแบบเชิงวิศวกรรมและเทคโนโลยีสารสนเทศในการสร้างเว็บไซต์</p></div>
+  <div class="cards">
+   <article class="plant-card"><div class="plant-top">💡</div><div class="plant-body"><h3>1. ระบุปัญหา</h3><p>ข้อมูลพรรณไม้ภายในโรงเรียนอาจกระจัดกระจายและค้นหาได้ยาก จึงต้องการจัดทำเว็บไซต์เพื่อรวบรวมความรู้ไว้ในแหล่งเดียว</p></div></article>
+   <article class="plant-card"><div class="plant-top">🔎</div><div class="plant-body"><h3>2. รวบรวมข้อมูล</h3><p>สำรวจพรรณไม้ในโรงเรียน สอบถามผู้รู้ และค้นคว้าข้อมูลจากแหล่งที่น่าเชื่อถือ เช่น ชื่อ ลักษณะ ประโยชน์ และการดูแล</p></div></article>
+   <article class="plant-card"><div class="plant-top">📝</div><div class="plant-body"><h3>3. ออกแบบวิธีแก้ปัญหา</h3><p>วางโครงสร้างเว็บไซต์ แบ่งเนื้อหาเป็นหมวดหมู่ ออกแบบเมนู สี ตัวอักษร และส่วนแสดงข้อมูลให้ใช้งานง่าย</p></div></article>
+   <article class="plant-card"><div class="plant-top">💻</div><div class="plant-body"><h3>4. พัฒนาชิ้นงาน</h3><p>ใช้ภาษา HTML กำหนดโครงสร้างหน้าเว็บ และใช้ CSS ตกแต่งรูปแบบ รวมถึง JavaScript เพื่อเพิ่มความสามารถในการค้นหาพรรณไม้</p></div></article>
+   <article class="plant-card"><div class="plant-top">🧪</div><div class="plant-body"><h3>5. ทดสอบและปรับปรุง</h3><p>ทดลองเปิดเว็บไซต์บนคอมพิวเตอร์และโทรศัพท์ ตรวจสอบเมนู การค้นหา การแสดงผล และแก้ไขข้อผิดพลาดที่พบ</p></div></article>
+   <article class="plant-card"><div class="plant-top">🌐</div><div class="plant-body"><h3>6. นำเสนอและเผยแพร่</h3><p>นำเสนอเว็บไซต์ให้ครูและเพื่อนนักเรียนใช้เป็นแหล่งเรียนรู้ พร้อมปรับปรุงข้อมูลให้ถูกต้องและเป็นปัจจุบัน</p></div></article>
+  </div>
+  <div class="about-box" style="margin-top:22px">
+   <h3 style="margin-top:0;color:#245b42">ความรู้และทักษะทางเทคโนโลยีที่ได้รับ</h3>
+   <ul>
+    <li><b>การคิดเชิงคำนวณ:</b> แบ่งปัญหาออกเป็นส่วนย่อยและจัดลำดับการทำงาน</li>
+    <li><b>การรู้เท่าทันสารสนเทศ:</b> ค้นหา ตรวจสอบ และเลือกใช้ข้อมูลจากแหล่งที่น่าเชื่อถือ</li>
+    <li><b>การออกแบบเว็บไซต์:</b> จัดวางเนื้อหาให้เป็นหมวดหมู่ อ่านง่าย และเหมาะกับผู้ใช้</li>
+    <li><b>การใช้เทคโนโลยีอย่างรับผิดชอบ:</b> เคารพลิขสิทธิ์ภาพและข้อมูล ไม่เผยแพร่ข้อมูลส่วนบุคคล และอ้างอิงแหล่งที่มา</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="care" style="background:#eef6ef">
+ <div class="wrap">
+  <div class="section-head"><h2>การดูแลพรรณไม้</h2><p>เริ่มต้นดูแลต้นไม้ด้วยวิธีง่าย ๆ</p></div>
+  <div class="steps">
+   <div class="step"><span>☀️</span><b>แสงแดด</b>เลือกบริเวณที่เหมาะกับพืชแต่ละชนิด</div>
+   <div class="step"><span>💧</span><b>การรดน้ำ</b>รดน้ำให้เหมาะสม ไม่มากหรือน้อยเกินไป</div>
+   <div class="step"><span>🪴</span><b>ดินและพื้นที่</b>ดูแลดินให้เหมาะกับการเจริญเติบโต</div>
+   <div class="step"><span>🍃</span><b>สังเกตและบันทึก</b>ติดตามการเปลี่ยนแปลงของพืช</div>
+  </div>
+ </div>
+</section>
+<section id="contact">
+ <div class="wrap">
+  <div class="notice"><h3>มาร่วมกันเพิ่มพื้นที่สีเขียว</h3><p>หากพบพรรณไม้ภายในโรงเรียน สามารถบันทึกชื่อ จุดที่พบ และลักษณะเด่น เพื่อนำมาเพิ่มเติมในคลังข้อมูลของเว็บไซต์</p><p><b>จัดทำโดย:</b> ม.3/13 เลขที่ 1, 4, 5, 7, 9, 10, 11, 12, 13, 14</p></div>
+  <div class="feedback-panel">
+   <div class="section-head"><h2>แสดงความคิดเห็น</h2><p>ข้อเสนอแนะของคุณจะช่วยให้เว็บไซต์พรรณไม้ดียิ่งขึ้น</p></div>
+   <form class="feedback-form" id="feedbackForm">
+    <label for="visitorName">ชื่อผู้แสดงความคิดเห็น (ไม่บังคับ)</label>
+    <input id="visitorName" name="visitorName" type="text" maxlength="100" placeholder="กรอกชื่อของคุณ">
+    <label for="visitorEmail">อีเมลติดต่อกลับ (ไม่บังคับ)</label>
+    <input id="visitorEmail" name="visitorEmail" type="email" maxlength="150" placeholder="example@email.com">
+    <label for="visitorComment">ข้อความแสดงความคิดเห็น</label>
+    <textarea id="visitorComment" name="visitorComment" maxlength="3000" required placeholder="เขียนความคิดเห็นหรือข้อเสนอแนะของคุณที่นี่..."></textarea>
+    <p class="feedback-help">เมื่อกดส่ง ระบบจะเปิดโปรแกรมอีเมลของคุณพร้อมกรอกข้อความถึงผู้สร้างเว็บไซต์ กรุณากดส่งในโปรแกรมอีเมลอีกครั้ง</p>
+    <button class="btn" type="submit">ส่งความคิดเห็นทางอีเมล</button>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+<footer><p>🌱 คลังพรรณไม้ทั่วประเทศไทย • โรงเรียนชัยภูมิภักดีชุมพล</p><p>แหล่งเรียนรู้ธรรมชาติ สร้างจิตสำนึกในการอนุรักษ์สิ่งแวดล้อม</p></footer>
+<script>
+const searchInput = document.getElementById('search');
+const regionFilter = document.getElementById('regionFilter');
+const plantCards = [...document.querySelectorAll('#plantCards .plant-card')];
+const plantCount = document.getElementById('plantCount');
+function filterPlants() {
+ const keyword = searchInput.value.trim().toLowerCase();
+ const region = regionFilter.value;
+ let shown = 0;
+ plantCards.forEach(card => {
+  const matchesText = card.dataset.name.toLowerCase().includes(keyword) || card.innerText.toLowerCase().includes(keyword);
+  const matchesRegion = region === 'all' || card.dataset.region === region;
+  const visible = matchesText && matchesRegion;
+  card.style.display = visible ? '' : 'none';
+  if (visible) shown++;
+ });
+ let empty = document.getElementById('emptyMessage');
+ if (!shown && !empty) {
+  empty = document.createElement('p'); empty.id='emptyMessage'; empty.className='empty';
+  empty.textContent='ไม่พบพรรณไม้ที่ตรงกับคำค้นหาหรือภูมิภาคที่เลือก'; document.getElementById('plantCards').appendChild(empty);
+ } else if (shown && empty) empty.remove();
+ plantCount.textContent = `แสดง ${shown} จาก ${plantCards.length} รายการ`;
+}
+searchInput.addEventListener('input', filterPlants);
+regionFilter.addEventListener('change', filterPlants);
+filterPlants();
+
+
+// โหลดภาพถ่ายพรรณไม้จริงจาก iNaturalist (แหล่งภาพสิ่งมีชีวิตจากผู้สังเกตการณ์ทั่วโลก)
+// ใช้ API แบบสาธารณะและใส่ชื่อวิทยาศาสตร์ของแต่ละการ์ดเพื่อให้ได้ภาพตรงชนิด
+async function loadRealPlantPhotos() {
+ const cards = [...document.querySelectorAll('#plantCards .plant-card')];
+ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+ let loaded = 0;
+ let status = document.getElementById('photoLoadStatus');
+ if (!status) {
+  status = document.createElement('p'); status.id = 'photoLoadStatus';
+  status.style.cssText = 'text-align:center;color:#526357;font-size:.9rem;margin:8px 0 18px';
+  const grid = document.getElementById('plantCards');
+  if (grid) grid.insertAdjacentElement('beforebegin', status);
+ }
+ status.textContent = `กำลังโหลดภาพถ่ายจริง 0/${cards.length} ชนิด...`;
+ async function getPhoto(scientificName) {
+  const query = new URLSearchParams({taxon_name:scientificName, photos:'true', per_page:'8', quality_grade:'research', order_by:'votes', order:'desc'});
+  const response = await fetch('https://api.inaturalist.org/v1/observations?' + query.toString(), {mode:'cors'});
+  if (!response.ok) throw new Error('iNaturalist API ' + response.status);
+  const data = await response.json();
+  for (const observation of (data.results || [])) {
+   const photo = observation.photos && observation.photos.find(p => p.url);
+   if (photo) return {url:photo.url.replace('/square.', '/large.'), page:observation.uri || 'https://www.inaturalist.org/observations/' + observation.id};
+  }
+  return null;
+ }
+ for (let i=0; i<cards.length; i++) {
+  const card=cards[i], area=card.querySelector('.plant-top');
+  const name=card.querySelector('.plant-body i')?.textContent.trim();
+  if (area && name) {
+   try {
+    const photo=await getPhoto(name);
+    if (photo) {
+     const img=document.createElement('img'); img.src=photo.url;
+     img.alt='ภาพถ่ายจริงของ '+(card.querySelector('h3')?.textContent.trim() || name);
+     img.loading='lazy'; img.referrerPolicy='no-referrer';
+     img.onerror=()=>{img.remove(); area.textContent='ภาพนี้โหลดไม่สำเร็จ';};
+     area.replaceChildren(img);
+     const link=document.createElement('a'); link.className='plant-photo-credit';
+     link.href=photo.page; link.target='_blank'; link.rel='noopener noreferrer';
+     link.textContent='ที่มาภาพ'; area.appendChild(link); loaded++;
+    } else { area.textContent='ไม่พบภาพถ่ายของชนิดนี้'; }
+   } catch(e) { area.textContent='โหลดภาพไม่ได้ — ตรวจสอบอินเทอร์เน็ต'; }
+  }
+  status.textContent=`กำลังโหลดภาพถ่ายจริง ${i+1}/${cards.length} ชนิด · พบภาพ ${loaded} ชนิด`;
+  await wait(250);
+ }
+ status.textContent=`โหลดเสร็จแล้ว พบภาพถ่ายจริง ${loaded} จาก ${cards.length} ชนิด · ภาพมาจาก iNaturalist`;
+}
+loadRealPlantPhotos();
+
+const feedbackForm = document.getElementById('feedbackForm');
+feedbackForm.addEventListener('submit', (event) => {
+ event.preventDefault();
+ const name = document.getElementById('visitorName').value.trim() || 'ไม่ระบุชื่อ';
+ const replyEmail = document.getElementById('visitorEmail').value.trim() || 'ไม่ได้ระบุ';
+ const comment = document.getElementById('visitorComment').value.trim();
+ if (!comment) { document.getElementById('visitorComment').focus(); return; }
+ const subject = 'ความคิดเห็นจากผู้เข้าชมเว็บไซต์พรรณไม้';
+ const body = `ชื่อผู้แสดงความคิดเห็น: ${name}\nอีเมลติดต่อกลับ: ${replyEmail}\n\nความคิดเห็น:\n${comment}`;
+ window.location.href = `mailto:45674@cb.ac.th?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
+
+</script>
+</body>
+</html>
